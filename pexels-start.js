@@ -85,3 +85,15 @@ function loadImages(category) { //dichiaro la funzione con il parametro che verr
             console.log("io vengo eseguito comunque");
         });
 }
+
+const form = document.querySelector("form")
+form.addEventListener("submit", ev => {
+    ev.preventDefault()
+    const search = document.getElementById("search")
+
+    if (search.value !== "") {
+        loadImages(search.value)
+    }
+})
+
+
